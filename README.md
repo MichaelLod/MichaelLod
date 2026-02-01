@@ -11,9 +11,12 @@ Full-stack engineer based in Austria, building things that solve real problems.
 **Daily drivers:** TypeScript, Node.js, React, Next.js, NestJS  
 **Data:** PostgreSQL, MongoDB, Redis  
 **Cloud:** AWS, Railway, Vercel  
+**Web3:** Solidity, Hardhat, Ethers.js  
 **Also enjoy:** Rust, Swift
 
 ## Recent projects
+
+- 🎵 [Soundverse](https://github.com/sound-verse/soundverse) — Web3 music NFT platform. TypeScript monorepo + GraphQL + Solidity smart contracts.
 
 - 🛡️ [CRA-AuditFlow](https://github.com/MichaelLod/CRA-AuditFlow) — Rust CLI for EU Cyber Resilience Act compliance. Offline SBOM analysis + vulnerability matching.
 
